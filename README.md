@@ -10,6 +10,10 @@ AI 应用开发、教学培训、技术指导与企业落地服务。网站自�
 - 牛牛电气系统：https://wwwlove3921-tech.github.io/niuniu-electrical-demo/
 - 氨岛实验室：https://wwwlove3921-tech.github.io/ammonia-island-lab/
 
+## 微信咨询
+
+官网底部展示用户提供的微信名片，支持点击放大并保存原图。
+
 ## 留言表单
 
 https://1374854.hlcode.vip/?id=Naf4XcQ
